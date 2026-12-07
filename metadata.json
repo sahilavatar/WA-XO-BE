@@ -1,0 +1,6 @@
+{
+  "name": "WA-XO-BE Archers",
+  "description": "The largest archery club in New Jersey, founded in 1946. 20-lane NFAA indoor range, 28-target outdoor field & 3D courses, Friday Night Shoots, JOAD, and seasonal leagues in Monmouth Junction, NJ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
